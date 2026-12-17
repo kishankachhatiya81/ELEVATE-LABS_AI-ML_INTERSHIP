@@ -157,3 +157,55 @@ Select **Kernel > Restart Kernel and Run All Cells** to reproduce the analysis a
 ## Key Results
 
 The notebook calculates results from the train/test split, exports the metrics to `outputs/model_metrics.csv`, and compares the simple and multiple models. The exact values can vary only if the random seed or preprocessing steps are changed.
+# Task 4: Classification with Logistic Regression
+
+This project builds a binary classifier using the Breast Cancer Wisconsin dataset. It demonstrates feature standardization, logistic regression training, probability predictions, threshold tuning, and model evaluation.
+
+## Files
+
+- `Task_4_Logistic_Regression.ipynb` - Complete analysis, code, visualizations, and interview answers
+- `data/breast_cancer.csv` - Dataset export used by the notebook
+- `outputs/` - Generated metrics and plots
+
+## Tools
+
+- Python
+- Pandas
+- Scikit-learn
+- Matplotlib
+- Seaborn
+
+## What the Notebook Does
+
+1. Loads the Breast Cancer Wisconsin dataset.
+2. Splits the data into training and test sets.
+3. Standardizes features with `StandardScaler`.
+4. Trains a logistic regression classifier.
+5. Evaluates the model using:
+   - Confusion matrix
+   - Accuracy
+   - Precision
+   - Recall
+   - F1-score
+   - ROC-AUC
+6. Plots the sigmoid function and ROC curve.
+7. Tunes the classification threshold.
+8. Answers the task interview questions.
+
+## Run Instructions
+
+From the project directory:
+
+```powershell
+python -m pip install pandas scikit-learn matplotlib seaborn jupyter
+jupyter notebook Task_4_Logistic_Regression.ipynb
+```
+
+Run all cells from top to bottom. The notebook saves:
+
+- `outputs/confusion_matrix.png`
+- `outputs/roc_curve.png`
+- `outputs/sigmoid_curve.png`
+- `outputs/threshold_comparison.csv`
+- `outputs/model_metrics.csv`
+
