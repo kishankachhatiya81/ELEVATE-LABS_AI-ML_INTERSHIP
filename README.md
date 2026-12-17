@@ -127,7 +127,7 @@ The notebook demonstrates:
 
 The dataset contains 20,640 California district records. The target variable is `median_house_value`. One source copy is stored in `data/housing.csv`; the notebook can also download it if the local file is missing.
 
-Source: https://github.com/ageron/handson-ml/tree/master/datasets/housing
+
 
 ## Requirements
 
