@@ -209,3 +209,77 @@ Run all cells from top to bottom. The notebook saves:
 - `outputs/threshold_comparison.csv`
 - `outputs/model_metrics.csv`
 
+# Task 5: Decision Trees and Random Forests
+
+This project demonstrates tree-based models for classification and regression with scikit-learn.
+
+## Files
+
+- `Task_5_Decision_Trees_Random_Forest.ipynb` - Complete notebook with code, visualizations, metrics, and interview answers
+- `data/processed.cleveland.data` - Original UCI Cleveland Heart Disease data
+- `data/heart_disease.csv` - Prepared binary-class heart disease dataset
+- `outputs/` - Model comparison, feature importance, cross-validation, and visualization files
+
+## Dataset
+
+The primary dataset is the UCI Cleveland Heart Disease dataset. It contains patient clinical attributes and an original diagnosis target with values from 0 to 4. The notebook converts this target to binary:
+
+- `0` - no heart disease
+- `1` - heart disease
+
+Missing `ca` and `thal` values are imputed with their median values.
+
+For a regression demonstration, the notebook uses scikit-learn's built-in Diabetes dataset.
+
+## What the Notebook Covers
+
+1. Loads and prepares the Heart Disease dataset.
+2. Creates a stratified training/test split.
+3. Trains an unrestricted Decision Tree and compares training/test accuracy.
+4. Tests several maximum depths to demonstrate overfitting.
+5. Trains a controlled Decision Tree and visualizes it.
+6. Trains a Random Forest and compares it with the Decision Tree.
+7. Plots Random Forest feature importance.
+8. Evaluates both classifiers with 5-fold stratified cross-validation.
+9. Demonstrates Decision Tree and Random Forest regressors.
+10. Answers the interview questions.
+
+## Requirements
+
+- Python 3
+- pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- scikit-learn
+- Jupyter Notebook
+
+Install the packages:
+
+```powershell
+python -m pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+```
+
+## Run Instructions
+
+From the project directory:
+
+```powershell
+jupyter notebook Task_5_Decision_Trees_Random_Forest.ipynb
+```
+
+Run all cells from top to bottom. The notebook creates or updates files in `data/` and `outputs/`.
+
+## Outputs
+
+- `decision_tree_depth_comparison.png/.csv`
+- `decision_tree.png`
+- `decision_tree_confusion_matrix.png`
+- `model_comparison.csv`
+- `feature_importance.png/.csv`
+- `cross_validation_scores.csv`
+- `cross_validation_comparison.png`
+- `regression_comparison.csv`
+
+
+
